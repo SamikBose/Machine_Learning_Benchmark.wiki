@@ -20,6 +20,8 @@ This gro file is the starting point of the codes: "" and "".
 **Input descriptors generation**:
 
 In order to use SVR and MBE to predict interaction energies of rigid clusters, one needs to train the two and three body interaction terms. The input descriptor needs to be a suitable function of the positions of the atoms or distances between them. We generate the all possible dimer and trimer configurations from the water decamer structures using the codes "" and "". The dimer and trimer configurations are set up for Q-Chem job for the prediction of BSSE-corrected interaction energy. 
-The codes that generate the two body and three body datasets from the Qchem outputs are "" and "". 
+
+The codes that generate the two body and three body datasets from the Qchem outputs are "" and "". There are three kinds of interatomic distances, O-O, O-H and H-H. These different types of distance reciprocals are sorted separately. For dimer, there are 9 such cases which can be divided into 1 O-O distance reciprocal, 4 O-H distance reciprocals and 4H-H distance reciprocals. The schematic representation of this input descriptor set is illustrated in Fig.1 in our paper. Similarly, in case of trimer, there are total 27 reciprocal distances of which 3 are for O-O, 12 are for O-H and 12 are for H-H distances, respectively. Each of these reciprocal distances are then sorted separately to form the descriptors.
+
 
 
